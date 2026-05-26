@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario no accesible</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #4e54c8, #8f94fb);
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border-radius: 10px;
+            width: 320px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        form div {
+            margin-bottom: 15px;
+        }
+
+        form div div {
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: none;
+            height: 70px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #4e54c8;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #3b40a4;
+        }
+    </style>
+</head>
+<body>
+
+<form method="post" action="add/project.php">
+
+    <!-- id oculto -->
+    <input type="hidden" name="id">
+
+    <div>
+        <div>Label</div>
+        <input type="text" name="label" placeholder="name" maxlength="255">
+    </div>
+
+    <div>
+        <div>Content</div>
+        <textarea name="content" placeholder="Content"></textarea>
+    </div>
+
+    <div>
+        <div>Category</div>
+        <textarea name="category" placeholder="Category"></textarea>
+    </div>
+
+    <button type="submit">Enviar</button>
+
+</form>
+
+</body>
+</html>
